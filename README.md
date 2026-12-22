@@ -1,12 +1,14 @@
-# StudentHub - Student CRUD Application
+# StudentHub – Student CRUD Application
 
 A full-stack Student Management Application built using the MERN Stack.
 
 ## Live Demo
-- **Frontend:** Paste your Vercel URL here
-- **Backend:** Paste your Render URL here
+
+- **Frontend:** https://student-crud-mocha.vercel.app/
+- **Backend:** https://student-crud-s7iv.onrender.com/
 
 ## Technologies Used
+
 - React.js
 - Node.js
 - Express.js
@@ -16,27 +18,34 @@ A full-stack Student Management Application built using the MERN Stack.
 - Vite
 
 ## Features
+
 - Add new student records
 - View all students
 - Edit student details
 - Delete student records
 - Search students
-- Cloud database integration
+- MongoDB Atlas cloud database integration
 
 ## Project Structure
+
 ```text
 student-crud/
 ├── backend/
 │   ├── models/
 │   ├── routes/
-│   └── server.js
+│   ├── server.js
+│   └── package.json
+│
 └── frontend/
-    └── src/
+    ├── src/
+    ├── public/
+    └── package.json
 ```
 
 ## Run Locally
 
 ### Backend
+
 ```bash
 cd backend
 npm install
@@ -44,6 +53,7 @@ node server.js
 ```
 
 ### Frontend
+
 ```bash
 cd frontend
 npm install
@@ -51,7 +61,9 @@ npm run dev
 ```
 
 ## Database
+
 MongoDB Atlas
 
 ## Author
+
 Amir Ansari
