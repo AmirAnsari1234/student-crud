@@ -6,6 +6,9 @@ A full-stack Student Management Application built using the MERN Stack.
 
 - **Frontend:** https://student-crud-mocha.vercel.app/
 - **Backend:** https://student-crud-s7iv.onrender.com/
+- ## Project Screenshot
+
+![Student CRUD Dashboard](student-crud.png)
 
 ## Technologies Used
 
